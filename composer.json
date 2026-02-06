@@ -1,0 +1,14 @@
+{
+    "name": "hospital-lucracia-paim/sistema-recem-nascidos",
+    "description": "Sistema de gestão de recém-nascidos - Hospital Lucrécia Paim",
+    "type": "project",
+    "require": {
+        "php": ">=7.4",
+        "phpmailer/phpmailer": "^6.6"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    }
+}

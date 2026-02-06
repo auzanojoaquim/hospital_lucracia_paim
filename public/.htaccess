@@ -1,0 +1,11 @@
+RewriteEngine On
+RewriteBase /hospital_lucracia_paim/public/
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php?url=$1 [QSA,L]
+
+<FilesMatch "\.(php|tpl|inc|log)$">
+    Order Deny,Allow
+    Deny from all
+</FilesMatch>

@@ -1,0 +1,4 @@
+*.my.output.*
+.my.output.*
+*.mysql.*
+.mysql.*
